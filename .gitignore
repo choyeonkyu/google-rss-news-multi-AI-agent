@@ -1,0 +1,4 @@
+.env
+multi-news-agent/
+__pycache__/
+*.pyc
